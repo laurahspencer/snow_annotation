@@ -22,14 +22,11 @@ Scripts and associated files are listed below in workflow order.
    - [`gx/`](gx/): FCS-GX screening reports, taxonomy results,
      and list of contaminant contigs.
    - [`fcsgx.out`](fcsgx.out): FCS-GX execution log.
-
-3. **Genome preprocessing**
    - [`slurm_clean.sh`](slurm_clean.sh): Remove contaminant
      sequences identified by FCS-GX using samtools and generate
      a cleaned, compressed genome FASTA for annotation.
-   - [`clean.out`](clean.out): Genome preprocessing log.
 
-4. **RNA-seq sample selection**
+3. **RNA-seq sample selection**
    - [`sample_selection/sample_selection.Rmd`](sample_selection/sample_selection.Rmd):
      R Markdown notebook documenting RNA-seq library selection
      across species, tissues, life stages, and experimental treatments.
@@ -40,7 +37,7 @@ Scripts and associated files are listed below in workflow order.
      RNA-seq libraries supplied to EGAPx, including 47 in-house
      libraries and 13 publicly available SRA libraries.
 
-5. **EGAPx configuration and offline preparation**
+4. **EGAPx configuration and offline preparation**
    - [`snow.yaml`](snow.yaml): EGAPx configuration file specifying
      the cleaned reference genome, RNA-seq inputs, NCBI taxonomy
      ID (41210), locus tag prefix (egapxlhs), and annotation parameters.
@@ -49,7 +46,7 @@ Scripts and associated files are listed below in workflow order.
    - [`prep_egapx_offline_mode.out`](prep_egapx_offline_mode.out):
      Offline preparation log.
 
-6. **Structural genome annotation**
+5. **Structural genome annotation**
    - [`slurm_egapx.sh`](slurm_egapx.sh): SLURM batch script for
      executing EGAPx v0.5.0 in offline mode using support data
      release egapxsupportdata_20251017.
@@ -60,7 +57,7 @@ Scripts and associated files are listed below in workflow order.
    - [`output/`](output/): Structural annotation outputs, statistics,
      evidence summaries, and validation reports.
 
-7. **Functional annotation**
+6. **Functional annotation**
    - Predicted protein sequences were functionally annotated using
      [eggNOG-mapper](https://github.com/eggnogdb/eggnog-mapper)
      through [Galaxy](https://usegalaxy.org/).
@@ -69,7 +66,7 @@ Scripts and associated files are listed below in workflow order.
      Gene Ontology (GO) terms, KEGG orthologues, and Pfam domains.
    - [`R/`](R/): R-formatted annotation resource for downstream analyses.
 
-8. **Annotation quality assessment**
+7. **Annotation quality assessment**
    - Assembly and gene model statistics were independently calculated
      from the genome assembly index and EGAPx GFF3 annotation and
      compared with the statistics reported by EGAPx.
@@ -102,6 +99,10 @@ and independent BUSCO assessments were performed after EGAPx completed.
 The scripts contain file paths, software environments, and SLURM
 resource allocations specific to UW Hyak. Input and working directory
 paths should be updated for execution in other computing environments.
+
+NOTE: This was run on the /scrubbed/ directory on Klone, but subsequently
+moved to the /gscratch/ for storage.  Therefore, some of the paths reference
+/scrubbed/ while others reference /gscratch/.  
 
 ## Annotation results
 
