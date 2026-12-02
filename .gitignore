@@ -1,0 +1,10 @@
+output/annotated_genome.asn
+output/complete.genomic.fna
+output/complete.genomic.gff
+output/complete.genomic.gtf
+output/complete.transcripts.fna
+GCA_016584305.1_ASM1658430v1_genomic.clean.fna.gz
+GCA_016584305.1_ASM1658430v1_genomic.fna
+GCA_016584305.1_ASM1658430v1_genomic.fna.fai
+GCA_016584305.1_ASM1658430v1_genomic.fna.gz
+srlab-NCBI-EGAPx.sif
