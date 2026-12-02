@@ -1,0 +1,5 @@
+cd /gscratch/srlab/lhs3/snow_annotation
+mkdir final_output
+cp /mmfs1/gscratch/srlab/containers/srlab-NCBI-EGAPx.sif .
+cp /mmfs1/gscratch/srlab/containers/run_egapx.sh .
+touch egapx_slurm.sh

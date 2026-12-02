@@ -1,0 +1,65 @@
+<?xml version="1.0"?>
+<FeatureCounts>
+  <OverallCounts>
+    <Counts feature_type="genes">
+      <Total>31371</Total>
+      <Subcount subtype="other">122</Subcount>
+      <Subcount subtype="non-transcribed pseudo">2859</Subcount>
+      <Subcount subtype="transcribed pseudo">259</Subcount>
+      <Subcount subtype="has variants">6255</Subcount>
+      <Subcount subtype="partial">1324</Subcount>
+      <Subcount subtype="Ig TCR segment">0</Subcount>
+      <Subcount subtype="non coding">7123</Subcount>
+      <Subcount subtype="protein coding">21008</Subcount>
+      <Subcount subtype="major correction">3470</Subcount>
+      <Subcount subtype="minor correction">0</Subcount>
+      <Subcount subtype="premature stop">88</Subcount>
+      <Subcount subtype="has frameshifts">3434</Subcount>
+    </Counts>
+    <Counts feature_type="mRNAs">
+      <Total>34180</Total>
+      <Subcount subtype="exon &lt;= 3nt">76</Subcount>
+      <Subcount subtype="partial">1289</Subcount>
+      <Subcount subtype="correction">3470</Subcount>
+      <Subcount subtype="model">34180</Subcount>
+      <Subcount subtype="fully supported">28264</Subcount>
+      <Subcount subtype="ab initio &gt; 5%">3108</Subcount>
+      <Subcount subtype="has gaps">0</Subcount>
+      <Subcount subtype="model with correction">3470</Subcount>
+    </Counts>
+    <Counts feature_type="non-coding RNAs">
+      <Total>10896</Total>
+      <Subcount subtype="exon &lt;= 3nt">0</Subcount>
+      <Subcount subtype="partial">34</Subcount>
+      <Subcount subtype="correction">0</Subcount>
+      <Subcount subtype="model">10896</Subcount>
+      <Subcount subtype="fully supported">8998</Subcount>
+      <Subcount subtype="ab initio &gt; 5%">0</Subcount>
+      <Subcount subtype="has gaps">0</Subcount>
+    </Counts>
+    <Counts feature_type="pseudo transcripts">
+      <Total>3267</Total>
+      <Subcount subtype="exon &lt;= 3nt">1</Subcount>
+      <Subcount subtype="partial">1</Subcount>
+      <Subcount subtype="correction">212</Subcount>
+      <Subcount subtype="model">3267</Subcount>
+      <Subcount subtype="fully supported">1093</Subcount>
+      <Subcount subtype="ab initio &gt; 5%">0</Subcount>
+      <Subcount subtype="has gaps">0</Subcount>
+    </Counts>
+    <Counts feature_type="CDSs">
+      <Total>34180</Total>
+      <Subcount subtype="exon &lt;= 3nt">704</Subcount>
+      <Subcount subtype="partial">1289</Subcount>
+      <Subcount subtype="correction">3470</Subcount>
+      <Subcount subtype="model">34180</Subcount>
+      <Subcount subtype="fully supported">28264</Subcount>
+      <Subcount subtype="ab initio &gt; 5%">3680</Subcount>
+      <Subcount subtype="model with correction">3470</Subcount>
+      <Subcount subtype="major correction">3470</Subcount>
+      <Subcount subtype="minor correction">0</Subcount>
+      <Subcount subtype="premature stop">88</Subcount>
+      <Subcount subtype="has frameshifts">3434</Subcount>
+    </Counts>
+  </OverallCounts>
+</FeatureCounts>

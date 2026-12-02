@@ -1,0 +1,3 @@
+##[["FCS genome report", 2, 1], {"git-rev": "v0.5.5-0-g0bda491", "run-date": "Sat Mar  7 13:42:07 2026", "db": {"build-date": "2023-01-24", "seqs": 3025824, "Gbp": 709.264}, "run-info": {"agg-cvg": 0.214594, "asserted-div": "anml:crustaceans", "inferred-primary-divs": ["anml:crustaceans"], "corrected-primary-divs": ["anml:crustaceans"], "genome-hash": "be218d744a6746ee"}}]
+#seq_id	start_pos	end_pos	seq_len	action	div	agg_cont_cov	top_tax_name
+JACEEZ010008220.1	1	24788	24788	EXCLUDE	anml:molluscs	52	Gigantopelta aegis

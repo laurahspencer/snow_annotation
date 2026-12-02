@@ -1,0 +1,65 @@
+
+--------------------------------------------------------------------------------------------
+
+NCBI collects limited usage data for each run of FCS by default. To disable usage reporting:
+
+python3 fcs.py --no-report-analytics ...
+
+or export NCBI_FCS_REPORT_ANALYTICS=1 to enable,
+or export NCBI_FCS_REPORT_ANALYTICS=0 to disable the reporting.
+
+Usage data collected by NCBI is documented in the FCS privacy notice
+at https://github.com/ncbi/fcs/blob/main/PRIVACY.md
+
+--------------------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+
+tax-id    : 41210
+fasta     : /sample-volume/GCA_016584305.1_ASM1658430v1_genomic.fna.gz
+size      : 556.95 MiB
+split-fa  : True
+BLAST-div : crustaceans
+gx-div    : anml:crustaceans
+w/same-tax: True
+bin-dir   : /app/bin
+gx-db     : /app/db/gxdb/gxdb/all.gxi build-date: 2023-01-24
+gx-ver    : Mar 18 2025 11:01:26; git:v0.5.5-0-g0bda491; sqlite:3.46.1
+output    : /output-volume//GCA_016584305.1_ASM1658430v1_genomic.fna.41210.taxonomy.rpt
+
+-----------------------------------------------------------------------------
+
+Collecting masking statistics...
+Collected masking stats:  2.00292 Gbp; 52.6456s; 38.0454 Mbp/s. Baseline: 2.25365
+
+Processed 34213 queries, 1986.93Mbp in 54913.6s. (0.0361828Mbp/s); num-jobs:19915
+Species                    : None
+Asserted div               : anml:crustaceans
+Inferred primary-divs      : ['anml:crustaceans']
+Corrected primary-divs     : ['anml:crustaceans']
+Putative contaminant divs  : ['anml:basal metazoans']
+Aggregate coverage         : 21%
+Minimum contam. coverage   : 47%
+
+-----------------------------------------------------------------------------
+
+fcs_gx_report.txt contamination summary:
+----------------------------------------
+                                seqs      bases
+                               ----- ----------
+TOTAL                              1      24788
+-----                          ----- ----------
+anml:molluscs                      1      24788
+
+-----------------------------------------------------------------------------
+
+fcs_gx_report.txt action summary:
+---------------------------------
+                                seqs      bases
+                               ----- ----------
+TOTAL                              1      24788
+-----                          ----- ----------
+EXCLUDE                            1      24788
+
+-----------------------------------------------------------------------------
+

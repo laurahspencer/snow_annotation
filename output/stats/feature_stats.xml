@@ -1,0 +1,108 @@
+<?xml version="1.0"?>
+<FeatureStats>
+  <OverallStats>
+    <TranscriptsPerGene>
+      <Min>1</Min>
+      <Max>50</Max>
+      <Mean>1.59972</Mean>
+      <Median>1</Median>
+    </TranscriptsPerGene>
+    <ExonsPerTranscript>
+      <Min>1</Min>
+      <Max>111</Max>
+      <Mean>6.85529</Mean>
+      <Median>5</Median>
+    </ExonsPerTranscript>
+    <LengthStats category="All transcripts">
+      <Count>45076</Count>
+      <Min>63</Min>
+      <Max>65308</Max>
+      <Mean>2593.91</Mean>
+      <Median>1913</Median>
+    </LengthStats>
+    <LengthStats category="CDSs">
+      <Count>34180</Count>
+      <Min>105</Min>
+      <Max>63423</Max>
+      <Mean>1574.88</Mean>
+      <Median>1146</Median>
+    </LengthStats>
+    <LengthStats category="Genes">
+      <Count>28253</Count>
+      <Min>60</Min>
+      <Max>726090</Max>
+      <Mean>21774.5</Mean>
+      <Median>8418</Median>
+    </LengthStats>
+    <LengthStats category="Single-exon transcripts">
+      <Count>1139</Count>
+      <Min>180</Min>
+      <Max>9658</Max>
+      <Mean>1730.88</Mean>
+      <Median>1311</Median>
+    </LengthStats>
+    <LengthStats category="Single-exon transcripts in coding models">
+      <Count>1139</Count>
+      <Min>180</Min>
+      <Max>9658</Max>
+      <Mean>1730.88</Mean>
+      <Median>1311</Median>
+    </LengthStats>
+    <LengthStats category="lncRNA">
+      <Count>7445</Count>
+      <Min>79</Min>
+      <Max>12578</Max>
+      <Mean>1470.92</Mean>
+      <Median>1005</Median>
+    </LengthStats>
+    <LengthStats category="mRNA">
+      <Count>34180</Count>
+      <Min>105</Min>
+      <Max>65308</Max>
+      <Mean>2957.14</Mean>
+      <Median>2232</Median>
+    </LengthStats>
+    <LengthStats category="misc_RNA">
+      <Count>1697</Count>
+      <Min>151</Min>
+      <Max>16894</Max>
+      <Mean>2786.46</Mean>
+      <Median>2219</Median>
+    </LengthStats>
+    <LengthStats category="rRNA">
+      <Count>44</Count>
+      <Min>118</Min>
+      <Max>1759</Max>
+      <Mean>159.091</Mean>
+      <Median>119</Median>
+    </LengthStats>
+    <LengthStats category="scaRNA">
+      <Count>1</Count>
+      <Min>132</Min>
+      <Max>132</Max>
+      <Mean>132</Mean>
+      <Median>132</Median>
+    </LengthStats>
+    <LengthStats category="snRNA">
+      <Count>371</Count>
+      <Min>101</Min>
+      <Max>201</Max>
+      <Mean>154.418</Mean>
+      <Median>162</Median>
+    </LengthStats>
+    <LengthStats category="snoRNA">
+      <Count>71</Count>
+      <Min>63</Min>
+      <Max>644</Max>
+      <Mean>143.789</Mean>
+      <Median>130</Median>
+    </LengthStats>
+    <LengthStats category="tRNA">
+      <Count>1267</Count>
+      <Min>68</Min>
+      <Max>84</Max>
+      <Mean>74.0631</Mean>
+      <Median>73</Median>
+    </LengthStats>
+  </OverallStats>
+</FeatureStats>

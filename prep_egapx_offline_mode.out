@@ -1,0 +1,19 @@
+For replicating this run use --data-version egapxsupportdata_20251017
+Downloading gnomon/2
+FAILED EOF: /gscratch/scrubbed/lhs3/snow_annotation/local_cache/gnomon/2/hmm_parameters/3983.params
+retrying...
+downloaded on retry: /gscratch/scrubbed/lhs3/snow_annotation/local_cache/gnomon/2/hmm_parameters/3983.params
+FAILED EOF: /gscratch/scrubbed/lhs3/snow_annotation/local_cache/gnomon/2/hmm_parameters/80427.params
+retrying...
+downloaded on retry: /gscratch/scrubbed/lhs3/snow_annotation/local_cache/gnomon/2/hmm_parameters/80427.params
+FAILED EOF: /gscratch/scrubbed/lhs3/snow_annotation/local_cache/gnomon/2/hmm_parameters/150705.params
+retrying...
+downloaded on retry: /gscratch/scrubbed/lhs3/snow_annotation/local_cache/gnomon/2/hmm_parameters/150705.params
+Downloading ortholog_references/4
+Downloading target_proteins/3
+Downloading taxonomy/2
+Downloading reference_sets/3
+Downloading misc/3
+Downloading cmsearch/1
+Downloading SRA
+Downloading BUSCO lineage arthropoda_odb10

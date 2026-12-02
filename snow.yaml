@@ -1,0 +1,9 @@
+genome: /gscratch/srlab/lhs3/snow_annotation/GCA_016584305.1_ASM1658430v1_genomic.clean.fna.gz
+short_reads: /gscratch/srlab/lhs3/snow_annotation/rnaseq_sets.txt
+taxid: 41210
+locus_tag_prefix: egapxlhs
+protein_aligner_name: miniprot
+cmsearch:
+  enabled: true
+trnascan:
+  enabled: true

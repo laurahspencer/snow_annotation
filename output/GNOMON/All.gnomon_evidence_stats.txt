@@ -1,0 +1,527 @@
+66214 total models, 47433 total genes, 115396 total evidence sequences
+0 mRNA, 0 EST, 115394 Protein, 0 longSRA, 0 RNASeq samples
+Models supported per sequence: mean 3.47164, min 1, max 64282
+Quantile distribution: 5% - 1, 25% - 1, 50% - 1, 75% - 2, 95% - 7
+Evidence sequences per model: mean 6.05028, min 1, max 579
+Quantile distribution: 5% - 2, 25% - 2, 50% - 2, 75% - 8, 95% - 15
+Best single alignment coverage per model: mean 95.7837, min 4, max 100
+Quantile distribution: 5% - 70, 25% - 99, 50% - 100, 75% - 100, 95% - 100
+Ab initio percentage of model: mean 2.97197, min 0, max 95
+Quantile distribution: 5% - 0, 25% - 0, 50% - 0, 75% - 0, 95% - 23
+Exons per model: mean 5.47214, min 1, max 111
+Quantile distribution: 5% - 2, 25% - 2, 50% - 3, 75% - 7, 95% - 16
+Model lengths: mean 2189.84, min 72, max 65338
+Quantile distribution: 5% - 243, 25% - 761, 50% - 1543, 75% - 2860, 95% - 6420
+Gene lengths: mean 16950.3, min 113, max 726090
+Quantile distribution: 5% - 461, 25% - 1392, 50% - 4369, 75% - 16465, 95% - 73459
+CDS lengths: mean 489.919, min 35, max 21150
+Quantile distribution: 5% - 86, 25% - 202, 50% - 363, 75% - 592, 95% - 1308
+CDS genome span: mean 21424.9, min 165, max 724094
+Quantile distribution: 5% - 615, 25% - 2172, 50% - 8298, 75% - 23075, 95% - 85677
+5' UTR Lengths: mean 353.098, min 1, max 10952
+Quantile distribution: 5% - 15, 25% - 92, 50% - 176, 75% - 382, 95% - 1236
+3' UTR Lengths: mean 1157.71, min 1, max 20390
+Quantile distribution: 5% - 31, 25% - 192, 50% - 583, 75% - 1518, 95% - 4331
+Models per gene: mean 1.39595, min 1, max 404
+Quantile distribution: 5% - 1, 25% - 1, 50% - 1, 75% - 1, 95% - 3
+Exon lengths: mean 400.172, min 3, max 20426
+Quantile distribution: 5% - 54, 25% - 117, 50% - 166, 75% - 280, 95% - 1633
+Intron lengths: mean 4308.06, min 30, max 594214
+Quantile distribution: 5% - 106, 25% - 378, 50% - 973, 75% - 2887, 95% - 17823
+Percent identity for Protein alignments: mean 79.2415, min 36, max 100
+Quantile distribution: 5% - 67, 25% - 74, 50% - 78, 75% - 85, 95% - 93
+
+Flag	Genes	Genes with variants	Models
+BestPlacement	11019	4137	21645
+ChangedByFilter	4172	1740	7723
+ConfirmedStart	12841	3685	22556
+ConfirmedStop	13604	3733	22946
+ConsistentCoverage	7134	3364	8833
+ExcludedReadthrough	1	0	1
+Frameshifts	6838	0	6838
+FullSupCDS	17322	5905	33179
+HasTrustedProt	6510	2537	11070
+NMD	1637	1047	3305
+Nested	9372	813	11096
+PolyA	15141	4375	26198
+Prot	21629	4386	33788
+Pseudo	7232	0	7232
+SR	45960	7017	64738
+Start	14170	2762	19770
+Stop	14074	2881	19880
+cDNAIntrons	34341	6993	52923
+coding	27829	5905	43686
+full-same-species-intron-support	37633	6993	56221
+has-3-utr	21056	5860	36397
+has-5-utr	20225	5868	35959
+non-coding	20068	1578	22528
+tCoords	21251	4128	30754
+
+Outlier evidence sequences: 
+#seq_id	taxid	sequence type	models supported	defline
+gnl|SRA|Sample	-1	NA	64282	NA
+gnl|SRA|NA	-1	NA	61266	NA
+ref|XP_063851533.1|	-1	Protein	181	NA
+ref|XP_069960149.1|	-1	Protein	57	NA
+ref|XP_066956003.1|	-1	Protein	54	NA
+ref|XP_027210854.1|	-1	Protein	53	NA
+ref|XP_042215956.1|	-1	Protein	53	NA
+ref|XP_045619670.1|	-1	Protein	53	NA
+ref|XP_053647601.1|	-1	Protein	53	NA
+ref|XP_063868633.1|	-1	Protein	53	NA
+ref|XP_064091330.1|	-1	Protein	53	NA
+ref|XP_066989975.1|	-1	Protein	53	NA
+ref|XP_068214191.1|	-1	Protein	53	NA
+ref|XP_071533673.1|	-1	Protein	53	NA
+ref|XP_069988181.1|	-1	Protein	52	NA
+ref|XP_064085280.1|	-1	Protein	48	NA
+ref|XP_066971412.1|	-1	Protein	46	NA
+ref|XP_050688339.1|	-1	Protein	43	NA
+ref|XP_064080265.1|	-1	Protein	43	NA
+ref|XP_066964690.1|	-1	Protein	43	NA
+
+Outlier supported models: 
+model 354574940468: supported by 579 sequences
+model 379288828148: supported by 579 sequences
+model 550051526948: supported by 579 sequences
+model 354574940500: supported by 578 sequences
+model 13052690788: supported by 574 sequences
+model 126893444148: supported by 574 sequences
+model 582262851396: supported by 574 sequences
+model 582262851460: supported by 574 sequences
+model 809943193572: supported by 574 sequences
+model 582262851588: supported by 573 sequences
+model 639180493988: supported by 573 sequences
+model 639180494052: supported by 573 sequences
+model 696102435140: supported by 573 sequences
+model 696102435172: supported by 573 sequences
+model 74538181476: supported by 572 sequences
+model 74538181508: supported by 572 sequences
+model 809944252964: supported by 572 sequences
+model 809944253124: supported by 572 sequences
+model 809944253140: supported by 572 sequences
+model 809944253156: supported by 572 sequences
+
+Outlier multi-exon models: 
+model 824131801060: 111 exons
+Core support: ref|XP_063839963.1|	
+model 824131801028: 110 exons
+Core support: ref|XP_063839963.1|	
+model 824131801076: 110 exons
+Core support: ref|XP_063839963.1|	
+model 824131801124: 110 exons
+Core support: ref|XP_063839963.1|	
+model 824131801140: 110 exons
+Core support: ref|XP_063839963.1|	
+model 824131801172: 110 exons
+Core support: ref|XP_063839963.1|	
+model 824131803764: 110 exons
+Core support: ref|XP_063839963.1|	
+model 824131801156: 109 exons
+Core support: ref|XP_063839963.1|	
+model 824131801188: 109 exons
+Core support: ref|XP_063839963.1|	
+model 824131801204: 109 exons
+Core support: ref|XP_063839963.1|	
+model 824131801220: 109 exons
+Core support: ref|XP_063839963.1|	
+model 824131801236: 109 exons
+Core support: ref|XP_063839963.1|	
+model 824131801252: 109 exons
+Core support: ref|XP_063839963.1|	
+model 824131801268: 109 exons
+Core support: ref|XP_063839963.1|	
+model 824131801316: 109 exons
+Core support: ref|XP_063839963.1|	
+model 824131801348: 109 exons
+Core support: ref|XP_063839963.1|	
+model 824131801364: 109 exons
+Core support: ref|XP_063839963.1|	
+model 824131801396: 109 exons
+Core support: ref|XP_063839963.1|	
+model 88313987: 108 exons
+Core support: ref|XP_063876636.1|	
+model 581554210244: 108 exons
+Core support: ref|XP_050702050.1|	
+
+Outlier multi-model genes: 
+gene 170780566980: 404 models
+Core support: NA
+gene 200757268180: 118 models
+Core support: NA
+gene 485150956644: 116 models
+Core support: NA
+gene 694744549188: 53 models
+Core support: ref|XP_063868633.1|	
+gene 809486004052: 49 models
+Core support: NA
+gene 539632907172: 47 models
+Core support: NA
+gene 861750234420: 47 models
+Core support: ref|XP_063868125.1|	
+gene 68056891396: 41 models
+Core support: ref|XP_063865779.1|	
+gene 409581585908: 39 models
+Core support: ref|XP_063865734.1|	
+gene 771319934516: 38 models
+Core support: NA
+gene 613549253748: 35 models
+Core support: ref|XP_063883543.1|	
+gene 835532728340: 33 models
+Core support: ref|XP_063888092.1|	
+gene 824131801044: 32 models
+Core support: ref|XP_063839963.1|	
+gene 400489998324: 29 models
+Core support: NA
+gene 113885852532: 27 models
+Core support: ref|XP_063850900.1|	
+gene 687317578276: 27 models
+Core support: NA
+gene 170807801892: 26 models
+Core support: NA
+gene 726026138836: 26 models
+Core support: ref|XP_063864169.1|	
+gene 853827175332: 26 models
+Core support: ref|XP_069970346.1|	
+gene 903120915252: 26 models
+Core support: ref|XP_063879764.1|	
+
+Outlier model lengths: 
+Long models:
+model 61128787: length 65338
+Core support: ref|XP_069167691.1|	
+model 581554210244: length 54640
+Core support: ref|XP_050702050.1|	
+model 74715219: length 40828
+Core support: ref|XP_069188568.1|	
+model 95133731: length 37364
+Core support: ref|XP_045592577.2|	
+model 216174555380: length 33197
+Core support: ref|XP_050734285.1|	
+model 861595224228: length 31720
+Core support: ref|NP_001137660.1|	
+model 824131801060: length 28711
+Core support: ref|XP_063839963.1|	
+model 824131801028: length 28630
+Core support: ref|XP_063839963.1|	
+model 824131803764: length 28630
+Core support: ref|XP_063839963.1|	
+model 824131801124: length 28627
+Core support: ref|XP_063839963.1|	
+model 824131801076: length 28617
+Core support: ref|XP_063839963.1|	
+model 824131801140: length 28609
+Core support: ref|XP_063839963.1|	
+model 824131801156: length 28603
+Core support: ref|XP_063839963.1|	
+model 824131801172: length 28600
+Core support: ref|XP_063839963.1|	
+model 824131801188: length 28600
+Core support: ref|XP_063839963.1|	
+model 824131801204: length 28594
+Core support: ref|XP_063839963.1|	
+model 824131801220: length 28594
+Core support: ref|XP_063839963.1|	
+model 824131801236: length 28591
+Core support: ref|XP_063839963.1|	
+model 824131801252: length 28582
+Core support: ref|XP_063839963.1|	
+model 824131801268: length 28573
+Core support: ref|XP_063839963.1|	
+
+Short models:
+model 140029970: length 72
+Core support: NA
+model 455369538084: length 78
+Core support: NA
+model 1260714578: length 79
+Core support: NA
+model 742305826: length 80
+Core support: NA
+model 1474879506: length 81
+Core support: NA
+model 2363412498: length 82
+Core support: NA
+model 801232727540: length 83
+Core support: NA
+model 1790279938: length 84
+Core support: NA
+model 896268276420: length 86
+Core support: NA
+model 469795631684: length 86
+Core support: NA
+model 1513238546: length 86
+Core support: NA
+model 2095509538: length 88
+Core support: NA
+model 1697378322: length 89
+Core support: NA
+model 1419186210: length 89
+Core support: NA
+model 2600931346: length 91
+Core support: NA
+model 236988671044: length 92
+Core support: NA
+model 3412328802: length 92
+Core support: NA
+model 268017730: length 92
+Core support: NA
+model 39798498: length 93
+Core support: NA
+model 3846834: length 93
+Core support: NA
+
+Outlier CDS lengths: 
+Long CDSs:
+model 61128787: CDS length 21150
+Core support: ref|XP_069167691.1|	
+model 581554210244: CDS length 17835
+Core support: ref|XP_050702050.1|	
+model 74715219: CDS length 11824
+Core support: ref|XP_069188568.1|	
+model 95133731: CDS length 11759
+Core support: ref|XP_045592577.2|	
+model 216174555380: CDS length 10492
+Core support: ref|XP_050734285.1|	
+model 824131801028: CDS length 9160
+Core support: ref|XP_063839963.1|	
+model 824131801060: CDS length 9160
+Core support: ref|XP_063839963.1|	
+model 824131801076: CDS length 9160
+Core support: ref|XP_063839963.1|	
+model 824131803764: CDS length 9160
+Core support: ref|XP_063839963.1|	
+model 824131801124: CDS length 9159
+Core support: ref|XP_063839963.1|	
+model 824131801140: CDS length 9153
+Core support: ref|XP_063839963.1|	
+model 824131801156: CDS length 9151
+Core support: ref|XP_063839963.1|	
+model 824131801172: CDS length 9150
+Core support: ref|XP_063839963.1|	
+model 824131801188: CDS length 9150
+Core support: ref|XP_063839963.1|	
+model 824131801204: CDS length 9148
+Core support: ref|XP_063839963.1|	
+model 824131801220: CDS length 9148
+Core support: ref|XP_063839963.1|	
+model 824131801236: CDS length 9147
+Core support: ref|XP_063839963.1|	
+model 824131801252: CDS length 9144
+Core support: ref|XP_063839963.1|	
+model 824131801268: CDS length 9141
+Core support: ref|XP_063839963.1|	
+model 824131801284: CDS length 9138
+Core support: ref|XP_063839963.1|	
+
+Short CDSs:
+model 16240819: CDS length 35
+Core support: ref|XP_063881927.1|	
+model 80209: CDS length 37
+Core support: ref|NP_611869.1|	
+model 75325491: CDS length 40
+Core support: ref|XP_063878979.1|	
+model 28295187: CDS length 44
+Core support: ref|XP_069958951.1|	
+model 34406467: CDS length 45
+Core support: ref|XP_063860887.1|	
+model 61517875: CDS length 46
+Core support: ref|XP_042218367.1|	
+model 110561: CDS length 49
+Core support: NA
+model 61375286772: CDS length 51
+Core support: NA
+model 2565837410: CDS length 51
+Core support: NA
+model 27807763: CDS length 52
+Core support: ref|XP_050709143.1|	
+model 34787379: CDS length 53
+Core support: ref|XP_063850487.1|	
+model 187425: CDS length 53
+Core support: ref|XP_050699982.1|	
+model 898987207332: CDS length 54
+Core support: NA
+model 897723696788: CDS length 54
+Core support: NA
+model 888769881348: CDS length 54
+Core support: NA
+model 880357213316: CDS length 54
+Core support: NA
+model 831054196932: CDS length 54
+Core support: NA
+model 800652862260: CDS length 54
+Core support: NA
+model 765953339444: CDS length 54
+Core support: NA
+model 728130137636: CDS length 54
+Core support: NA
+
+Outlier exon lengths: 
+Long exons:
+model 1733625284 exon 49: length 20426
+Core support: NA
+model 61141027 exon 6: length 19975
+Core support: ref|XP_063877227.1|	
+model 1430400260 exon 2: length 18003
+Core support: NA
+model 1526807124 exon 7: length 16648
+Core support: NA
+model 95133731 exon 2: length 16481
+Core support: ref|XP_045592577.2|	
+model 2741085156 exon 11: length 15261
+Core support: NA
+model 2741085412 exon 12: length 15261
+Core support: NA
+model 2741085428 exon 11: length 15261
+Core support: NA
+model 2741085572 exon 12: length 15261
+Core support: NA
+model 2767632452 exon 1: length 15190
+Core support: NA
+model 143688580 exon 2: length 14411
+Core support: NA
+model 1269953892 exon 1: length 14385
+Core support: NA
+model 74715219 exon 10: length 13645
+Core support: ref|XP_069188568.1|	
+model 2741085220 exon 12: length 13592
+Core support: NA
+model 2296525700 exon 1: length 13496
+Core support: NA
+model 2296525716 exon 1: length 13496
+Core support: NA
+model 2741085204 exon 12: length 13373
+Core support: NA
+model 61128787 exon 19: length 13372
+Core support: ref|XP_069167691.1|	
+model 2741085188 exon 12: length 13145
+Core support: NA
+model 2741085268 exon 13: length 13145
+Core support: NA
+
+Short exons:
+model 42082339 exon 5: length 3
+Core support: NA
+model 161409 exon 1: length 3
+Core support: ref|XP_050723255.1|	
+model 54273 exon 7: length 3
+Core support: ref|XP_063884624.1|	
+model 11761 exon 1: length 3
+Core support: NA
+model 3366032356 exon 7: length 4
+Core support: NA
+model 3264251844 exon 1: length 4
+Core support: NA
+model 2627745060 exon 1: length 4
+Core support: NA
+model 1145128404 exon 1: length 4
+Core support: NA
+model 552383490 exon 3: length 4
+Core support: NA
+model 521301362 exon 1: length 4
+Core support: NA
+model 314625716 exon 11: length 4
+Core support: NA
+model 258090676 exon 1: length 4
+Core support: NA
+model 103739459 exon 5: length 4
+Core support: NA
+model 102793283 exon 1: length 4
+Core support: ref|XP_063878893.1|	
+model 101937299 exon 8: length 4
+Core support: ref|XP_063885409.1|	
+model 96182435 exon 1: length 4
+Core support: ref|XP_050714176.1|	
+model 95539235 exon 5: length 4
+Core support: ref|XP_063865485.1|	
+model 95343011 exon 1: length 4
+Core support: ref|XP_063849969.1|	
+model 89215059 exon 4: length 4
+Core support: ref|XP_071552061.1|	
+model 82112547 exon 4: length 4
+Core support: NA
+
+Outlier intron lengths: 
+Long introns:
+model 2365197588 intron 1: length 594214
+Core support: NA
+model 3365000244 intron 1: length 572064
+Core support: NA
+model 2365197828 intron 1: length 567788
+Core support: NA
+model 2365197508 intron 1: length 548159
+Core support: NA
+model 1674114836 intron 2: length 540373
+Core support: NA
+model 1674114900 intron 2: length 540373
+Core support: NA
+model 3935417700 intron 1: length 532095
+Core support: NA
+model 2365197700 intron 1: length 524542
+Core support: NA
+model 2225326900 intron 1: length 506844
+Core support: NA
+model 2365197268 intron 1: length 504913
+Core support: NA
+model 2365197300 intron 1: length 504913
+Core support: NA
+model 2365197316 intron 1: length 504913
+Core support: NA
+model 2365197476 intron 1: length 504913
+Core support: NA
+model 2365197492 intron 1: length 504913
+Core support: NA
+model 2365197524 intron 1: length 504913
+Core support: NA
+model 2365197540 intron 1: length 504913
+Core support: NA
+model 2365197556 intron 1: length 504913
+Core support: NA
+model 2915338436 intron 1: length 479642
+Core support: NA
+model 4092832452 intron 1: length 469733
+Core support: NA
+model 2365197572 intron 1: length 467056
+Core support: NA
+
+Short introns:
+model 4282389892 intron 1: length 30
+Core support: NA
+model 4273060468 intron 1: length 30
+Core support: NA
+model 4253297236 intron 1: length 30
+Core support: NA
+model 4152497364 intron 1: length 30
+Core support: NA
+model 4152464276 intron 1: length 30
+Core support: NA
+model 4152410996 intron 1: length 30
+Core support: NA
+model 4131487556 intron 1: length 30
+Core support: NA
+model 4094693796 intron 1: length 30
+Core support: NA
+model 4087503316 intron 1: length 30
+Core support: NA
+model 4087503252 intron 1: length 30
+Core support: NA
+model 4087502228 intron 1: length 30
+Core support: NA
+model 4077964212 intron 1: length 30
+Core support: NA
+model 4050656340 intron 1: length 30
+Core support: NA
+model 4017113700 intron 1: length 30
+Core support: NA
+model 4002448436 intron 1: length 30
+Core support: NA
+model 3997338004 intron 2: length 30
+Core support: NA
+model 3997336948 intron 2: length 30
+Core support: NA
+model 3997336852 intron 1: length 30
+Core support: NA
+model 3990951860 intron 1: length 30
+Core support: NA
+model 3977293844 intron 1: length 30
+Core support: NA

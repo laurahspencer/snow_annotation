@@ -1,0 +1,209 @@
+---
+title: "sample_selection_rnaseq"
+author: "Laura Spencer"
+date: "2026-02-28"
+output: html_document
+---
+
+Select RNASeq samples to use for snowcrab genome annotation. Data available from: 
+- Juvenile snow crab in OA, whole bodies homoegenized 
+- Tanner males in OA over time, cuticle
+- Tanner & snow males, OA comparison, muscle, gill, hepatopancreas
+- Snow ovigerous females: muscle, gill, hepatopancreas
+
+Sample selection method: 1 sample with most data per treatment / factor 
+
+#### Load libraries 
+
+```{r, message=FALSE, warning=FALSE, results=FALSE, render=F}
+# Add all required libraries that are installed with install.packages() here
+list.of.packages <- c("tidyverse", "readxl", "janitor", "purrr", "ggpubr", "googlesheets4", "plotly", "colorspace","ggplot2", "scales", "ggpubr", "data.table", "qqman", "GenomicRanges", "IRanges", "patchwork")
+
+# Load all required libraries
+all.packages <- c(list.of.packages)
+lapply(all.packages, FUN = function(X) {
+  do.call("require", list(X))
+})
+
+`%!in%` = Negate(`%in%`)
+```
+
+### Set number of samples to pull per treatment / factor for each experiment 
+
+```{r}
+n=1
+```
+
+
+### Juvenile snow crab in OA, whole bodies homoegenized 
+
+```{r, warning=F, message=FALSE}
+snow_juveniles <- read_delim("../snow-crab_RNASeq-2022/results/star_snowcrab_genome/multiqc_data/multiqc_general_stats.txt", 
+           col_names = c("sample", "percent_mapped", "count_mapped"), skip=1) %>% 
+  mutate(sample=as.numeric(gsub("sample_","",sample))) %>% arrange(sample) %>%
+  left_join(
+    read_excel("../snow-crab_RNASeq-2022/data/Crabs for RNA analysis.xlsx", skip=7) %>% clean_names() %>% 
+              mutate(exposure_duration=case_when(exposure_duration=="N/A"~"short", T~exposure_duration)),
+    by=c("sample"="crab_number")) %>% 
+  group_by(p_h_treatment, exposure_duration) %>% slice_max(count_mapped, n=n)
+```
+
+### Tanner males in OA over time, cuticle
+
+Here I use aligned counts (to snow genome) to identify the samples with most data (1 per treatment)
+
+```{r, warning=F, message=FALSE}
+tanner_cuticle <- 
+  read_delim("../tanner-cuticle/aligned_snow/multiqc/multiqc_data/multiqc_general_stats.txt", 
+           col_names = c("sample", "percent_mapped", "count_mapped"), skip=1) %>% 
+  mutate(sample=as.character(sample)) %>% 
+  left_join(read_excel("../tanner-cuticle/Cuticle and RNA sample list.xlsx") %>% clean_names() %>% 
+  dplyr::rename("ph"="p_h_treatment", "time"="exposure_time_d", "sample"="sample_number") %>% 
+  mutate(ph=gsub("A|a","8.0",ph)) %>% mutate(treatment=paste0(ph, "_", time)) %>% 
+ mutate(across(c(ph:crab_number, treatment), as.factor), sample=as.character(sample))) %>% 
+  group_by(ph, time) %>% slice_max(count_mapped, n=n)
+```
+
+### Tanner & snow males, OA comparison, muscle, gill, hepatopancreas
+
+```{r, warning=F, message=FALSE}
+species_comparison <- read_delim("species_comparison_R1_filesizes.csv") %>% 
+  mutate(sample=gsub("_R1_001.fastq.gz","",File)) %>% 
+  mutate(tissue=case_when(grepl("Gill",sample)~"Gill",
+                          grepl("Hepato",sample)~"Hepato",
+                          grepl("Muscle",sample)~"Muscle"),
+         ph=case_when(grepl("7-5",sample)~"7.5",
+                          grepl("7-8",sample)~"7.8",
+                          grepl("A",sample)~"8.0")) %>% 
+  filter(!is.na(sample)) %>% 
+  group_by(tissue, ph) %>% slice_max(Data, n=n)
+```
+
+### Snow ovigerous females: muscle, gill, hepatopancreas
+
+NEED TREATMENT INFO FOR THIS 
+
+```{r, warning=F, message=FALSE}
+ovigerous <- read_delim("ovigerous_R1_filesizes.csv") %>% 
+  mutate(sample=gsub("_R1_001.fastq.gz","",File)) %>% 
+  mutate(tissue=case_when(grepl("Gill",sample)~"Gill",
+                          grepl("Hepato",sample)~"Hepato",
+                          grepl("Muscle",sample)~"Muscle")) %>% 
+  filter(!is.na(sample)) %>% 
+  group_by(tissue) %>% slice_max(Data, n = 3)
+```
+
+```{r}
+tanner_selection <- data.frame("r1"= c(
+  "TCSelectionGillR2467_R1_001.fastq.gz",
+  "TCSelectionGillR1331_R1_001.fastq.gz",
+  "TCSelectionMuscleR2467_R1_001.fastq.gz",
+  "TCSelectionMuscleR1331_R1_001.fastq.gz",
+  "TCSelectionHepatoR2467_R1_001.fastq.gz",
+  "TCSelectionHepatoR1331_R1_001.fastq.gz")) %>% 
+  mutate(r2=r1) %>% mutate(r2=gsub("_R1_","_R2_",r2))
+```
+
+
+### Combine list of samples to rsync by filename 
+
+```{r}
+fastq <-  
+  bind_rows(
+  snow_juveniles %>% mutate(sample=paste0("S",sample)) %>% 
+    left_join(
+      read_delim("metadata-15987845-processed-ok.tsv"), 
+      by=c("sample"="sample_name")) %>% ungroup() %>%  
+    dplyr::select(filename:filename4) %>% 
+     tidyr::pivot_longer(
+      cols = everything(),
+      values_to = "filename",
+      values_drop_na = TRUE) %>% 
+    dplyr::select(filename) %>%
+    mutate(set="juveniles") %>% dplyr::select(set, filename),
+
+  tanner_selection %>% 
+    tidyr::pivot_longer(
+      cols = everything(),
+      values_to = "filename",
+      values_drop_na = TRUE) %>% 
+    dplyr::select(filename) %>%
+    mutate(set="hybrids_selection") %>% dplyr::select(set, filename),
+  
+  tanner_cuticle %>% left_join(
+    read_delim("metadata-16022722-processed-ok.tsv") %>% 
+      mutate(sample_name=as.character(sample_name)), 
+    by=c("sample"="sample_name")) %>% ungroup() %>%  
+    dplyr::select(filename:filename4) %>% 
+     tidyr::pivot_longer(
+      cols = everything(),
+      values_to = "filename",
+      values_drop_na = TRUE) %>% 
+    dplyr::select(filename) %>%
+    mutate(set="cuticle") %>% dplyr::select(set, filename),
+
+  
+  species_comparison %>% 
+  left_join(
+    read_delim("metadata-16013002-processed-ok.tsv"), 
+    by=c("File"="filename")) %>% ungroup() %>%  
+    dplyr::select(File, filename2) %>% 
+     tidyr::pivot_longer(
+      cols = everything(),
+      values_to = "filename",
+      values_drop_na = TRUE) %>% 
+    dplyr::select(filename) %>%
+    mutate(set="comparative") %>% dplyr::select(set, filename),
+
+  
+  ovigerous %>% 
+  mutate(file2=File)%>%
+  mutate(file2=gsub("_R1_", "_R2_",file2)) %>% ungroup() %>%  
+    dplyr::select(File, file2) %>% 
+     tidyr::pivot_longer(
+      cols = everything(),
+      values_to = "filename",
+      values_drop_na = TRUE) %>% 
+    dplyr::select(filename) %>%
+    mutate(set="ovigerous") %>% dplyr::select(set, filename)) 
+
+fastq %>% filter(set %!in% c("juveniles", "cuticle")) %>%  
+  dplyr::select(filename) %>% 
+  write_delim("snow_annotation_sets_fastq.txt", delim="\t")
+
+fastq %>% filter(set %in% c("cuticle")) %>%  dplyr::select(filename) %>% 
+  write_delim("snow_annotation_cuticle_fastq.txt", delim="\t")
+
+fastq %>% filter(set == "juveniles") %>%  
+  filter(grepl("5010",filename)) %>%   dplyr::select(filename) %>% 
+  write_delim("snow_annotation_juveniles_5010_fastq.txt", delim="\t")
+
+fastq %>% filter(set == "juveniles") %>%  
+  filter(grepl("5329",filename)) %>%   dplyr::select(filename) %>% 
+  write_delim("snow_annotation_juveniles_5329_fastq.txt", delim="\t")
+```
+
+
+### Combine list of samples to grab using SRA Accession Numbers <-- couldn't do this, data no yet released 
+
+```{r}
+snow_juvenile_accessions <- (snow_juveniles %>% mutate(sample=paste0("S",sample)) %>% 
+  left_join(
+    read_delim("metadata-15987845-processed-ok.tsv"), 
+    by=c("sample"="sample_name")))$accession
+
+tanner_cuticle_accessions <- (tanner_cuticle %>% left_join(
+  read_delim("metadata-16022722-processed-ok.tsv") %>% 
+    mutate(sample_name=as.character(sample_name)), 
+  by=c("sample"="sample_name")))$accession
+
+species_comparison_accessions <- (species_comparison %>% 
+  left_join(
+    read_delim("metadata-16013002-processed-ok.tsv"), 
+    by=c("File"="filename")))$accession
+
+#ovigerous_accessions
+
+length(c(snow_juvenile_accessions, tanner_cuticle_accessions, species_comparison_accessions, ovigerous$File))
+```
+

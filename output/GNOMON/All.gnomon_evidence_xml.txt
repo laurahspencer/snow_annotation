@@ -1,0 +1,1254 @@
+<?xml version="1.0"?>
+<GnomonEvidenceSummary>
+  <SupportByBags/>
+  <SupportByOrganism>
+    <Organism OrgName="Unknown">
+      <SequencesUsed>115396</SequencesUsed>
+    </Organism>
+  </SupportByOrganism>
+  <SupportByBagAndOrganism/>
+  <GnomonGlobalStats>
+    <Totals>
+      <Models>66214</Models>
+      <Genes>47433</Genes>
+      <Evidence>
+        <All>115396</All>
+        <mRNA>0</mRNA>
+        <EST>0</EST>
+        <Protein>115394</Protein>
+        <longSRA>0</longSRA>
+        <RNASeqSamples>0</RNASeqSamples>
+      </Evidence>
+    </Totals>
+    <Stats Label="ModelsSupportedPerSequence">
+      <Mean>3.47164</Mean>
+      <Min>1</Min>
+      <Max>64282</Max>
+      <Percentile5>1</Percentile5>
+      <Percentile25>1</Percentile25>
+      <Percentile50>1</Percentile50>
+      <Percentile75>2</Percentile75>
+      <Percentile95>7</Percentile95>
+    </Stats>
+    <Stats Label="EvidenceSequencePerModel">
+      <Mean>6.05028</Mean>
+      <Min>1</Min>
+      <Max>579</Max>
+      <Percentile5>2</Percentile5>
+      <Percentile25>2</Percentile25>
+      <Percentile50>2</Percentile50>
+      <Percentile75>8</Percentile75>
+      <Percentile95>15</Percentile95>
+    </Stats>
+    <Stats Label="BestSingleCoveragePerModel">
+      <Mean>95.7837</Mean>
+      <Min>4</Min>
+      <Max>100</Max>
+      <Percentile5>70</Percentile5>
+      <Percentile25>99</Percentile25>
+      <Percentile50>100</Percentile50>
+      <Percentile75>100</Percentile75>
+      <Percentile95>100</Percentile95>
+    </Stats>
+    <Stats Label="AbInitioPct">
+      <Mean>2.97197</Mean>
+      <Min>0</Min>
+      <Max>95</Max>
+      <Percentile5>0</Percentile5>
+      <Percentile25>0</Percentile25>
+      <Percentile50>0</Percentile50>
+      <Percentile75>0</Percentile75>
+      <Percentile95>23</Percentile95>
+    </Stats>
+    <Stats Label="ExonsPerModel">
+      <Mean>5.47214</Mean>
+      <Min>1</Min>
+      <Max>111</Max>
+      <Percentile5>2</Percentile5>
+      <Percentile25>2</Percentile25>
+      <Percentile50>3</Percentile50>
+      <Percentile75>7</Percentile75>
+      <Percentile95>16</Percentile95>
+    </Stats>
+    <Stats Label="ModelLengths">
+      <Mean>2189.84</Mean>
+      <Min>72</Min>
+      <Max>65338</Max>
+      <Percentile5>243</Percentile5>
+      <Percentile25>761</Percentile25>
+      <Percentile50>1543</Percentile50>
+      <Percentile75>2860</Percentile75>
+      <Percentile95>6420</Percentile95>
+    </Stats>
+    <Stats Label="GeneLengths">
+      <Mean>16950.3</Mean>
+      <Min>113</Min>
+      <Max>726090</Max>
+      <Percentile5>461</Percentile5>
+      <Percentile25>1392</Percentile25>
+      <Percentile50>4369</Percentile50>
+      <Percentile75>16465</Percentile75>
+      <Percentile95>73459</Percentile95>
+    </Stats>
+    <Stats Label="CDSLengths">
+      <Mean>489.919</Mean>
+      <Min>35</Min>
+      <Max>21150</Max>
+      <Percentile5>86</Percentile5>
+      <Percentile25>202</Percentile25>
+      <Percentile50>363</Percentile50>
+      <Percentile75>592</Percentile75>
+      <Percentile95>1308</Percentile95>
+    </Stats>
+    <Stats Label="CDSGenomeSpans">
+      <Mean>21424.9</Mean>
+      <Min>165</Min>
+      <Max>724094</Max>
+      <Percentile5>615</Percentile5>
+      <Percentile25>2172</Percentile25>
+      <Percentile50>8298</Percentile50>
+      <Percentile75>23075</Percentile75>
+      <Percentile95>85677</Percentile95>
+    </Stats>
+    <Stats Label="UTR5primeLengths">
+      <Mean>353.098</Mean>
+      <Min>1</Min>
+      <Max>10952</Max>
+      <Percentile5>15</Percentile5>
+      <Percentile25>92</Percentile25>
+      <Percentile50>176</Percentile50>
+      <Percentile75>382</Percentile75>
+      <Percentile95>1236</Percentile95>
+    </Stats>
+    <Stats Label="UTR3primeLengths">
+      <Mean>1157.71</Mean>
+      <Min>1</Min>
+      <Max>20390</Max>
+      <Percentile5>31</Percentile5>
+      <Percentile25>192</Percentile25>
+      <Percentile50>583</Percentile50>
+      <Percentile75>1518</Percentile75>
+      <Percentile95>4331</Percentile95>
+    </Stats>
+    <Stats Label="ModelsPerGene">
+      <Mean>1.39595</Mean>
+      <Min>1</Min>
+      <Max>404</Max>
+      <Percentile5>1</Percentile5>
+      <Percentile25>1</Percentile25>
+      <Percentile50>1</Percentile50>
+      <Percentile75>1</Percentile75>
+      <Percentile95>3</Percentile95>
+    </Stats>
+    <Stats Label="ExonLengths">
+      <Mean>400.172</Mean>
+      <Min>3</Min>
+      <Max>20426</Max>
+      <Percentile5>54</Percentile5>
+      <Percentile25>117</Percentile25>
+      <Percentile50>166</Percentile50>
+      <Percentile75>280</Percentile75>
+      <Percentile95>1633</Percentile95>
+    </Stats>
+    <Stats Label="IntronLengths">
+      <Mean>4308.06</Mean>
+      <Min>30</Min>
+      <Max>594214</Max>
+      <Percentile5>106</Percentile5>
+      <Percentile25>378</Percentile25>
+      <Percentile50>973</Percentile50>
+      <Percentile75>2887</Percentile75>
+      <Percentile95>17823</Percentile95>
+    </Stats>
+    <Stats Label="ProteinPctIdentity">
+      <Mean>79.2415</Mean>
+      <Min>36</Min>
+      <Max>100</Max>
+      <Percentile5>67</Percentile5>
+      <Percentile25>74</Percentile25>
+      <Percentile50>78</Percentile50>
+      <Percentile75>85</Percentile75>
+      <Percentile95>93</Percentile95>
+    </Stats>
+  </GnomonGlobalStats>
+  <GlobalFlagCounts>
+    <FlagCounts Flag="BestPlacement">
+      <Genes>11019</Genes>
+      <GenesWithVariants>4137</GenesWithVariants>
+      <Models>21645</Models>
+    </FlagCounts>
+    <FlagCounts Flag="ChangedByFilter">
+      <Genes>4172</Genes>
+      <GenesWithVariants>1740</GenesWithVariants>
+      <Models>7723</Models>
+    </FlagCounts>
+    <FlagCounts Flag="ConfirmedStart">
+      <Genes>12841</Genes>
+      <GenesWithVariants>3685</GenesWithVariants>
+      <Models>22556</Models>
+    </FlagCounts>
+    <FlagCounts Flag="ConfirmedStop">
+      <Genes>13604</Genes>
+      <GenesWithVariants>3733</GenesWithVariants>
+      <Models>22946</Models>
+    </FlagCounts>
+    <FlagCounts Flag="ConsistentCoverage">
+      <Genes>7134</Genes>
+      <GenesWithVariants>3364</GenesWithVariants>
+      <Models>8833</Models>
+    </FlagCounts>
+    <FlagCounts Flag="ExcludedReadthrough">
+      <Genes>1</Genes>
+      <GenesWithVariants>0</GenesWithVariants>
+      <Models>1</Models>
+    </FlagCounts>
+    <FlagCounts Flag="Frameshifts">
+      <Genes>6838</Genes>
+      <GenesWithVariants>0</GenesWithVariants>
+      <Models>6838</Models>
+    </FlagCounts>
+    <FlagCounts Flag="FullSupCDS">
+      <Genes>17322</Genes>
+      <GenesWithVariants>5905</GenesWithVariants>
+      <Models>33179</Models>
+    </FlagCounts>
+    <FlagCounts Flag="HasTrustedProt">
+      <Genes>6510</Genes>
+      <GenesWithVariants>2537</GenesWithVariants>
+      <Models>11070</Models>
+    </FlagCounts>
+    <FlagCounts Flag="NMD">
+      <Genes>1637</Genes>
+      <GenesWithVariants>1047</GenesWithVariants>
+      <Models>3305</Models>
+    </FlagCounts>
+    <FlagCounts Flag="Nested">
+      <Genes>9372</Genes>
+      <GenesWithVariants>813</GenesWithVariants>
+      <Models>11096</Models>
+    </FlagCounts>
+    <FlagCounts Flag="PolyA">
+      <Genes>15141</Genes>
+      <GenesWithVariants>4375</GenesWithVariants>
+      <Models>26198</Models>
+    </FlagCounts>
+    <FlagCounts Flag="Prot">
+      <Genes>21629</Genes>
+      <GenesWithVariants>4386</GenesWithVariants>
+      <Models>33788</Models>
+    </FlagCounts>
+    <FlagCounts Flag="Pseudo">
+      <Genes>7232</Genes>
+      <GenesWithVariants>0</GenesWithVariants>
+      <Models>7232</Models>
+    </FlagCounts>
+    <FlagCounts Flag="SR">
+      <Genes>45960</Genes>
+      <GenesWithVariants>7017</GenesWithVariants>
+      <Models>64738</Models>
+    </FlagCounts>
+    <FlagCounts Flag="Start">
+      <Genes>14170</Genes>
+      <GenesWithVariants>2762</GenesWithVariants>
+      <Models>19770</Models>
+    </FlagCounts>
+    <FlagCounts Flag="Stop">
+      <Genes>14074</Genes>
+      <GenesWithVariants>2881</GenesWithVariants>
+      <Models>19880</Models>
+    </FlagCounts>
+    <FlagCounts Flag="cDNAIntrons">
+      <Genes>34341</Genes>
+      <GenesWithVariants>6993</GenesWithVariants>
+      <Models>52923</Models>
+    </FlagCounts>
+    <FlagCounts Flag="coding">
+      <Genes>27829</Genes>
+      <GenesWithVariants>5905</GenesWithVariants>
+      <Models>43686</Models>
+    </FlagCounts>
+    <FlagCounts Flag="full-same-species-intron-support">
+      <Genes>37633</Genes>
+      <GenesWithVariants>6993</GenesWithVariants>
+      <Models>56221</Models>
+    </FlagCounts>
+    <FlagCounts Flag="has-3-utr">
+      <Genes>21056</Genes>
+      <GenesWithVariants>5860</GenesWithVariants>
+      <Models>36397</Models>
+    </FlagCounts>
+    <FlagCounts Flag="has-5-utr">
+      <Genes>20225</Genes>
+      <GenesWithVariants>5868</GenesWithVariants>
+      <Models>35959</Models>
+    </FlagCounts>
+    <FlagCounts Flag="non-coding">
+      <Genes>20068</Genes>
+      <GenesWithVariants>1578</GenesWithVariants>
+      <Models>22528</Models>
+    </FlagCounts>
+    <FlagCounts Flag="tCoords">
+      <Genes>21251</Genes>
+      <GenesWithVariants>4128</GenesWithVariants>
+      <Models>30754</Models>
+    </FlagCounts>
+  </GlobalFlagCounts>
+  <Outliers>
+    <OutliersList Label="ModelsPerEvidence">
+      <Outlier Id="gnl|SRA|Sample">
+        <Value>64282</Value>
+        <Taxid>-1</Taxid>
+        <SequenceType>NA</SequenceType>
+      </Outlier>
+      <Outlier Id="gnl|SRA|NA">
+        <Value>61266</Value>
+        <Taxid>-1</Taxid>
+        <SequenceType>NA</SequenceType>
+      </Outlier>
+      <Outlier Id="ref|XP_063851533.1|">
+        <Value>181</Value>
+        <Taxid>-1</Taxid>
+        <SequenceType>Protein</SequenceType>
+      </Outlier>
+      <Outlier Id="ref|XP_069960149.1|">
+        <Value>57</Value>
+        <Taxid>-1</Taxid>
+        <SequenceType>Protein</SequenceType>
+      </Outlier>
+      <Outlier Id="ref|XP_066956003.1|">
+        <Value>54</Value>
+        <Taxid>-1</Taxid>
+        <SequenceType>Protein</SequenceType>
+      </Outlier>
+      <Outlier Id="ref|XP_027210854.1|">
+        <Value>53</Value>
+        <Taxid>-1</Taxid>
+        <SequenceType>Protein</SequenceType>
+      </Outlier>
+      <Outlier Id="ref|XP_042215956.1|">
+        <Value>53</Value>
+        <Taxid>-1</Taxid>
+        <SequenceType>Protein</SequenceType>
+      </Outlier>
+      <Outlier Id="ref|XP_045619670.1|">
+        <Value>53</Value>
+        <Taxid>-1</Taxid>
+        <SequenceType>Protein</SequenceType>
+      </Outlier>
+      <Outlier Id="ref|XP_053647601.1|">
+        <Value>53</Value>
+        <Taxid>-1</Taxid>
+        <SequenceType>Protein</SequenceType>
+      </Outlier>
+      <Outlier Id="ref|XP_063868633.1|">
+        <Value>53</Value>
+        <Taxid>-1</Taxid>
+        <SequenceType>Protein</SequenceType>
+      </Outlier>
+      <Outlier Id="ref|XP_064091330.1|">
+        <Value>53</Value>
+        <Taxid>-1</Taxid>
+        <SequenceType>Protein</SequenceType>
+      </Outlier>
+      <Outlier Id="ref|XP_066989975.1|">
+        <Value>53</Value>
+        <Taxid>-1</Taxid>
+        <SequenceType>Protein</SequenceType>
+      </Outlier>
+      <Outlier Id="ref|XP_068214191.1|">
+        <Value>53</Value>
+        <Taxid>-1</Taxid>
+        <SequenceType>Protein</SequenceType>
+      </Outlier>
+      <Outlier Id="ref|XP_071533673.1|">
+        <Value>53</Value>
+        <Taxid>-1</Taxid>
+        <SequenceType>Protein</SequenceType>
+      </Outlier>
+      <Outlier Id="ref|XP_069988181.1|">
+        <Value>52</Value>
+        <Taxid>-1</Taxid>
+        <SequenceType>Protein</SequenceType>
+      </Outlier>
+      <Outlier Id="ref|XP_064085280.1|">
+        <Value>48</Value>
+        <Taxid>-1</Taxid>
+        <SequenceType>Protein</SequenceType>
+      </Outlier>
+      <Outlier Id="ref|XP_066971412.1|">
+        <Value>46</Value>
+        <Taxid>-1</Taxid>
+        <SequenceType>Protein</SequenceType>
+      </Outlier>
+      <Outlier Id="ref|XP_050688339.1|">
+        <Value>43</Value>
+        <Taxid>-1</Taxid>
+        <SequenceType>Protein</SequenceType>
+      </Outlier>
+      <Outlier Id="ref|XP_064080265.1|">
+        <Value>43</Value>
+        <Taxid>-1</Taxid>
+        <SequenceType>Protein</SequenceType>
+      </Outlier>
+      <Outlier Id="ref|XP_066964690.1|">
+        <Value>43</Value>
+        <Taxid>-1</Taxid>
+        <SequenceType>Protein</SequenceType>
+      </Outlier>
+    </OutliersList>
+    <OutliersList Label="EvidencePerModel">
+      <Outlier Id="354574940468">
+        <Value>579</Value>
+      </Outlier>
+      <Outlier Id="379288828148">
+        <Value>579</Value>
+      </Outlier>
+      <Outlier Id="550051526948">
+        <Value>579</Value>
+      </Outlier>
+      <Outlier Id="354574940500">
+        <Value>578</Value>
+      </Outlier>
+      <Outlier Id="13052690788">
+        <Value>574</Value>
+      </Outlier>
+      <Outlier Id="126893444148">
+        <Value>574</Value>
+      </Outlier>
+      <Outlier Id="582262851396">
+        <Value>574</Value>
+      </Outlier>
+      <Outlier Id="582262851460">
+        <Value>574</Value>
+      </Outlier>
+      <Outlier Id="809943193572">
+        <Value>574</Value>
+      </Outlier>
+      <Outlier Id="582262851588">
+        <Value>573</Value>
+      </Outlier>
+      <Outlier Id="639180493988">
+        <Value>573</Value>
+      </Outlier>
+      <Outlier Id="639180494052">
+        <Value>573</Value>
+      </Outlier>
+      <Outlier Id="696102435140">
+        <Value>573</Value>
+      </Outlier>
+      <Outlier Id="696102435172">
+        <Value>573</Value>
+      </Outlier>
+      <Outlier Id="74538181476">
+        <Value>572</Value>
+      </Outlier>
+      <Outlier Id="74538181508">
+        <Value>572</Value>
+      </Outlier>
+      <Outlier Id="809944252964">
+        <Value>572</Value>
+      </Outlier>
+      <Outlier Id="809944253124">
+        <Value>572</Value>
+      </Outlier>
+      <Outlier Id="809944253140">
+        <Value>572</Value>
+      </Outlier>
+      <Outlier Id="809944253156">
+        <Value>572</Value>
+      </Outlier>
+    </OutliersList>
+    <OutliersList Label="MultiExonModels">
+      <Outlier Id="824131801060">
+        <Value>111</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801028">
+        <Value>110</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801076">
+        <Value>110</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801124">
+        <Value>110</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801140">
+        <Value>110</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801172">
+        <Value>110</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131803764">
+        <Value>110</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801156">
+        <Value>109</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801188">
+        <Value>109</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801204">
+        <Value>109</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801220">
+        <Value>109</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801236">
+        <Value>109</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801252">
+        <Value>109</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801268">
+        <Value>109</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801316">
+        <Value>109</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801348">
+        <Value>109</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801364">
+        <Value>109</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801396">
+        <Value>109</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="88313987">
+        <Value>108</Value>
+        <CoreSupportId>ref|XP_063876636.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="581554210244">
+        <Value>108</Value>
+        <CoreSupportId>ref|XP_050702050.1|</CoreSupportId>
+      </Outlier>
+    </OutliersList>
+    <OutliersList Label="MultiModelGenes">
+      <Outlier Id="170780566980">
+        <Value>404</Value>
+      </Outlier>
+      <Outlier Id="200757268180">
+        <Value>118</Value>
+      </Outlier>
+      <Outlier Id="485150956644">
+        <Value>116</Value>
+      </Outlier>
+      <Outlier Id="694744549188">
+        <Value>53</Value>
+        <CoreSupportId>ref|XP_063868633.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="809486004052">
+        <Value>49</Value>
+      </Outlier>
+      <Outlier Id="539632907172">
+        <Value>47</Value>
+      </Outlier>
+      <Outlier Id="861750234420">
+        <Value>47</Value>
+        <CoreSupportId>ref|XP_063868125.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="68056891396">
+        <Value>41</Value>
+        <CoreSupportId>ref|XP_063865779.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="409581585908">
+        <Value>39</Value>
+        <CoreSupportId>ref|XP_063865734.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="771319934516">
+        <Value>38</Value>
+      </Outlier>
+      <Outlier Id="613549253748">
+        <Value>35</Value>
+        <CoreSupportId>ref|XP_063883543.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="835532728340">
+        <Value>33</Value>
+        <CoreSupportId>ref|XP_063888092.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801044">
+        <Value>32</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="400489998324">
+        <Value>29</Value>
+      </Outlier>
+      <Outlier Id="113885852532">
+        <Value>27</Value>
+        <CoreSupportId>ref|XP_063850900.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="687317578276">
+        <Value>27</Value>
+      </Outlier>
+      <Outlier Id="170807801892">
+        <Value>26</Value>
+      </Outlier>
+      <Outlier Id="726026138836">
+        <Value>26</Value>
+        <CoreSupportId>ref|XP_063864169.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="853827175332">
+        <Value>26</Value>
+        <CoreSupportId>ref|XP_069970346.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="903120915252">
+        <Value>26</Value>
+        <CoreSupportId>ref|XP_063879764.1|</CoreSupportId>
+      </Outlier>
+    </OutliersList>
+    <OutliersList Label="LongModels">
+      <Outlier Id="61128787">
+        <Value>65338</Value>
+        <CoreSupportId>ref|XP_069167691.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="581554210244">
+        <Value>54640</Value>
+        <CoreSupportId>ref|XP_050702050.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="74715219">
+        <Value>40828</Value>
+        <CoreSupportId>ref|XP_069188568.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="95133731">
+        <Value>37364</Value>
+        <CoreSupportId>ref|XP_045592577.2|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="216174555380">
+        <Value>33197</Value>
+        <CoreSupportId>ref|XP_050734285.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="861595224228">
+        <Value>31720</Value>
+        <CoreSupportId>ref|NP_001137660.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801060">
+        <Value>28711</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801028">
+        <Value>28630</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131803764">
+        <Value>28630</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801124">
+        <Value>28627</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801076">
+        <Value>28617</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801140">
+        <Value>28609</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801156">
+        <Value>28603</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801172">
+        <Value>28600</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801188">
+        <Value>28600</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801204">
+        <Value>28594</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801220">
+        <Value>28594</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801236">
+        <Value>28591</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801252">
+        <Value>28582</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801268">
+        <Value>28573</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+    </OutliersList>
+    <OutliersList Label="ShortModels">
+      <Outlier Id="140029970">
+        <Value>72</Value>
+      </Outlier>
+      <Outlier Id="455369538084">
+        <Value>78</Value>
+      </Outlier>
+      <Outlier Id="1260714578">
+        <Value>79</Value>
+      </Outlier>
+      <Outlier Id="742305826">
+        <Value>80</Value>
+      </Outlier>
+      <Outlier Id="1474879506">
+        <Value>81</Value>
+      </Outlier>
+      <Outlier Id="2363412498">
+        <Value>82</Value>
+      </Outlier>
+      <Outlier Id="801232727540">
+        <Value>83</Value>
+      </Outlier>
+      <Outlier Id="1790279938">
+        <Value>84</Value>
+      </Outlier>
+      <Outlier Id="896268276420">
+        <Value>86</Value>
+      </Outlier>
+      <Outlier Id="469795631684">
+        <Value>86</Value>
+      </Outlier>
+      <Outlier Id="1513238546">
+        <Value>86</Value>
+      </Outlier>
+      <Outlier Id="2095509538">
+        <Value>88</Value>
+      </Outlier>
+      <Outlier Id="1697378322">
+        <Value>89</Value>
+      </Outlier>
+      <Outlier Id="1419186210">
+        <Value>89</Value>
+      </Outlier>
+      <Outlier Id="2600931346">
+        <Value>91</Value>
+      </Outlier>
+      <Outlier Id="236988671044">
+        <Value>92</Value>
+      </Outlier>
+      <Outlier Id="3412328802">
+        <Value>92</Value>
+      </Outlier>
+      <Outlier Id="268017730">
+        <Value>92</Value>
+      </Outlier>
+      <Outlier Id="39798498">
+        <Value>93</Value>
+      </Outlier>
+      <Outlier Id="3846834">
+        <Value>93</Value>
+      </Outlier>
+    </OutliersList>
+    <OutliersList Label="LongCDS">
+      <Outlier Id="61128787">
+        <Value>21150</Value>
+        <CoreSupportId>ref|XP_069167691.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="581554210244">
+        <Value>17835</Value>
+        <CoreSupportId>ref|XP_050702050.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="74715219">
+        <Value>11824</Value>
+        <CoreSupportId>ref|XP_069188568.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="95133731">
+        <Value>11759</Value>
+        <CoreSupportId>ref|XP_045592577.2|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="216174555380">
+        <Value>10492</Value>
+        <CoreSupportId>ref|XP_050734285.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801028">
+        <Value>9160</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801060">
+        <Value>9160</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801076">
+        <Value>9160</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131803764">
+        <Value>9160</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801124">
+        <Value>9159</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801140">
+        <Value>9153</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801156">
+        <Value>9151</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801172">
+        <Value>9150</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801188">
+        <Value>9150</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801204">
+        <Value>9148</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801220">
+        <Value>9148</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801236">
+        <Value>9147</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801252">
+        <Value>9144</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801268">
+        <Value>9141</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="824131801284">
+        <Value>9138</Value>
+        <CoreSupportId>ref|XP_063839963.1|</CoreSupportId>
+      </Outlier>
+    </OutliersList>
+    <OutliersList Label="ShortCDS">
+      <Outlier Id="16240819">
+        <Value>35</Value>
+        <CoreSupportId>ref|XP_063881927.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="80209">
+        <Value>37</Value>
+        <CoreSupportId>ref|NP_611869.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="75325491">
+        <Value>40</Value>
+        <CoreSupportId>ref|XP_063878979.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="28295187">
+        <Value>44</Value>
+        <CoreSupportId>ref|XP_069958951.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="34406467">
+        <Value>45</Value>
+        <CoreSupportId>ref|XP_063860887.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="61517875">
+        <Value>46</Value>
+        <CoreSupportId>ref|XP_042218367.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="110561">
+        <Value>49</Value>
+      </Outlier>
+      <Outlier Id="61375286772">
+        <Value>51</Value>
+      </Outlier>
+      <Outlier Id="2565837410">
+        <Value>51</Value>
+      </Outlier>
+      <Outlier Id="27807763">
+        <Value>52</Value>
+        <CoreSupportId>ref|XP_050709143.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="34787379">
+        <Value>53</Value>
+        <CoreSupportId>ref|XP_063850487.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="187425">
+        <Value>53</Value>
+        <CoreSupportId>ref|XP_050699982.1|</CoreSupportId>
+      </Outlier>
+      <Outlier Id="898987207332">
+        <Value>54</Value>
+      </Outlier>
+      <Outlier Id="897723696788">
+        <Value>54</Value>
+      </Outlier>
+      <Outlier Id="888769881348">
+        <Value>54</Value>
+      </Outlier>
+      <Outlier Id="880357213316">
+        <Value>54</Value>
+      </Outlier>
+      <Outlier Id="831054196932">
+        <Value>54</Value>
+      </Outlier>
+      <Outlier Id="800652862260">
+        <Value>54</Value>
+      </Outlier>
+      <Outlier Id="765953339444">
+        <Value>54</Value>
+      </Outlier>
+      <Outlier Id="728130137636">
+        <Value>54</Value>
+      </Outlier>
+    </OutliersList>
+    <OutliersList Label="LongExons">
+      <Outlier Id="1733625284">
+        <Value>20426</Value>
+        <Exon>49</Exon>
+      </Outlier>
+      <Outlier Id="61141027">
+        <Value>19975</Value>
+        <CoreSupportId>ref|XP_063877227.1|</CoreSupportId>
+        <Exon>6</Exon>
+      </Outlier>
+      <Outlier Id="1430400260">
+        <Value>18003</Value>
+        <Exon>2</Exon>
+      </Outlier>
+      <Outlier Id="1526807124">
+        <Value>16648</Value>
+        <Exon>7</Exon>
+      </Outlier>
+      <Outlier Id="95133731">
+        <Value>16481</Value>
+        <CoreSupportId>ref|XP_045592577.2|</CoreSupportId>
+        <Exon>2</Exon>
+      </Outlier>
+      <Outlier Id="2741085156">
+        <Value>15261</Value>
+        <Exon>11</Exon>
+      </Outlier>
+      <Outlier Id="2741085412">
+        <Value>15261</Value>
+        <Exon>12</Exon>
+      </Outlier>
+      <Outlier Id="2741085428">
+        <Value>15261</Value>
+        <Exon>11</Exon>
+      </Outlier>
+      <Outlier Id="2741085572">
+        <Value>15261</Value>
+        <Exon>12</Exon>
+      </Outlier>
+      <Outlier Id="2767632452">
+        <Value>15190</Value>
+        <Exon>1</Exon>
+      </Outlier>
+      <Outlier Id="143688580">
+        <Value>14411</Value>
+        <Exon>2</Exon>
+      </Outlier>
+      <Outlier Id="1269953892">
+        <Value>14385</Value>
+        <Exon>1</Exon>
+      </Outlier>
+      <Outlier Id="74715219">
+        <Value>13645</Value>
+        <CoreSupportId>ref|XP_069188568.1|</CoreSupportId>
+        <Exon>10</Exon>
+      </Outlier>
+      <Outlier Id="2741085220">
+        <Value>13592</Value>
+        <Exon>12</Exon>
+      </Outlier>
+      <Outlier Id="2296525700">
+        <Value>13496</Value>
+        <Exon>1</Exon>
+      </Outlier>
+      <Outlier Id="2296525716">
+        <Value>13496</Value>
+        <Exon>1</Exon>
+      </Outlier>
+      <Outlier Id="2741085204">
+        <Value>13373</Value>
+        <Exon>12</Exon>
+      </Outlier>
+      <Outlier Id="61128787">
+        <Value>13372</Value>
+        <CoreSupportId>ref|XP_069167691.1|</CoreSupportId>
+        <Exon>19</Exon>
+      </Outlier>
+      <Outlier Id="2741085188">
+        <Value>13145</Value>
+        <Exon>12</Exon>
+      </Outlier>
+      <Outlier Id="2741085268">
+        <Value>13145</Value>
+        <Exon>13</Exon>
+      </Outlier>
+    </OutliersList>
+    <OutliersList Label="ShortExons">
+      <Outlier Id="42082339">
+        <Value>3</Value>
+        <Exon>5</Exon>
+      </Outlier>
+      <Outlier Id="161409">
+        <Value>3</Value>
+        <CoreSupportId>ref|XP_050723255.1|</CoreSupportId>
+        <Exon>1</Exon>
+      </Outlier>
+      <Outlier Id="54273">
+        <Value>3</Value>
+        <CoreSupportId>ref|XP_063884624.1|</CoreSupportId>
+        <Exon>7</Exon>
+      </Outlier>
+      <Outlier Id="11761">
+        <Value>3</Value>
+        <Exon>1</Exon>
+      </Outlier>
+      <Outlier Id="3366032356">
+        <Value>4</Value>
+        <Exon>7</Exon>
+      </Outlier>
+      <Outlier Id="3264251844">
+        <Value>4</Value>
+        <Exon>1</Exon>
+      </Outlier>
+      <Outlier Id="2627745060">
+        <Value>4</Value>
+        <Exon>1</Exon>
+      </Outlier>
+      <Outlier Id="1145128404">
+        <Value>4</Value>
+        <Exon>1</Exon>
+      </Outlier>
+      <Outlier Id="552383490">
+        <Value>4</Value>
+        <Exon>3</Exon>
+      </Outlier>
+      <Outlier Id="521301362">
+        <Value>4</Value>
+        <Exon>1</Exon>
+      </Outlier>
+      <Outlier Id="314625716">
+        <Value>4</Value>
+        <Exon>11</Exon>
+      </Outlier>
+      <Outlier Id="258090676">
+        <Value>4</Value>
+        <Exon>1</Exon>
+      </Outlier>
+      <Outlier Id="103739459">
+        <Value>4</Value>
+        <Exon>5</Exon>
+      </Outlier>
+      <Outlier Id="102793283">
+        <Value>4</Value>
+        <CoreSupportId>ref|XP_063878893.1|</CoreSupportId>
+        <Exon>1</Exon>
+      </Outlier>
+      <Outlier Id="101937299">
+        <Value>4</Value>
+        <CoreSupportId>ref|XP_063885409.1|</CoreSupportId>
+        <Exon>8</Exon>
+      </Outlier>
+      <Outlier Id="96182435">
+        <Value>4</Value>
+        <CoreSupportId>ref|XP_050714176.1|</CoreSupportId>
+        <Exon>1</Exon>
+      </Outlier>
+      <Outlier Id="95539235">
+        <Value>4</Value>
+        <CoreSupportId>ref|XP_063865485.1|</CoreSupportId>
+        <Exon>5</Exon>
+      </Outlier>
+      <Outlier Id="95343011">
+        <Value>4</Value>
+        <CoreSupportId>ref|XP_063849969.1|</CoreSupportId>
+        <Exon>1</Exon>
+      </Outlier>
+      <Outlier Id="89215059">
+        <Value>4</Value>
+        <CoreSupportId>ref|XP_071552061.1|</CoreSupportId>
+        <Exon>4</Exon>
+      </Outlier>
+      <Outlier Id="82112547">
+        <Value>4</Value>
+        <Exon>4</Exon>
+      </Outlier>
+    </OutliersList>
+    <OutliersList Label="LongIntrons">
+      <Outlier Id="2365197588">
+        <Value>594214</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="3365000244">
+        <Value>572064</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="2365197828">
+        <Value>567788</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="2365197508">
+        <Value>548159</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="1674114836">
+        <Value>540373</Value>
+        <Intron>2</Intron>
+      </Outlier>
+      <Outlier Id="1674114900">
+        <Value>540373</Value>
+        <Intron>2</Intron>
+      </Outlier>
+      <Outlier Id="3935417700">
+        <Value>532095</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="2365197700">
+        <Value>524542</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="2225326900">
+        <Value>506844</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="2365197268">
+        <Value>504913</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="2365197300">
+        <Value>504913</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="2365197316">
+        <Value>504913</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="2365197476">
+        <Value>504913</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="2365197492">
+        <Value>504913</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="2365197524">
+        <Value>504913</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="2365197540">
+        <Value>504913</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="2365197556">
+        <Value>504913</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="2915338436">
+        <Value>479642</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="4092832452">
+        <Value>469733</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="2365197572">
+        <Value>467056</Value>
+        <Intron>1</Intron>
+      </Outlier>
+    </OutliersList>
+    <OutliersList Label="ShortIntrons">
+      <Outlier Id="4282389892">
+        <Value>30</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="4273060468">
+        <Value>30</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="4253297236">
+        <Value>30</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="4152497364">
+        <Value>30</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="4152464276">
+        <Value>30</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="4152410996">
+        <Value>30</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="4131487556">
+        <Value>30</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="4094693796">
+        <Value>30</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="4087503316">
+        <Value>30</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="4087503252">
+        <Value>30</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="4087502228">
+        <Value>30</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="4077964212">
+        <Value>30</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="4050656340">
+        <Value>30</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="4017113700">
+        <Value>30</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="4002448436">
+        <Value>30</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="3997338004">
+        <Value>30</Value>
+        <Intron>2</Intron>
+      </Outlier>
+      <Outlier Id="3997336948">
+        <Value>30</Value>
+        <Intron>2</Intron>
+      </Outlier>
+      <Outlier Id="3997336852">
+        <Value>30</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="3990951860">
+        <Value>30</Value>
+        <Intron>1</Intron>
+      </Outlier>
+      <Outlier Id="3977293844">
+        <Value>30</Value>
+        <Intron>1</Intron>
+      </Outlier>
+    </OutliersList>
+  </Outliers>
+</GnomonEvidenceSummary>

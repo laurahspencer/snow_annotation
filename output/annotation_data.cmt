@@ -1,0 +1,10 @@
+StructuredCommentPrefix	##Genome-Annotation-Data-START##
+Annotation Provider	GenBank submitter
+Annotation Status	Full annotation
+Annotation Name	GB_2026_03_13
+Annotation Pipeline	NCBI EGAPx
+Annotation Software Version	0.5.0
+Annotation Method	Gnomon; cmsearch; tRNAscan-SE
+Features Annotated	Gene; mRNA; CDS; ncRNA
+Annotation Date	03/13/2026
+StructuredCommentSuffix	##Genome-Annotation-Data-END##
