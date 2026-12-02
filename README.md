@@ -396,15 +396,29 @@ The original reference genome assembly is publicly available from
 [NCBI GenBank (GCA_016584305.1)](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_016584305.1/)
 under [BioProject PRJNA602365](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA602365).
 
-Publicly available RNA-seq libraries used as evidence for structural
-annotation were obtained from the following BioProjects:
+Structural annotation was supported by 60 paired-end RNA-seq
+FASTQ sets representing 55 RNA-seq libraries, including 42
+in-house libraries and 13 previously publicly available libraries.
+Five juvenile snow crab libraries were each represented by two
+paired-end FASTQ sets.
 
-- [PRJNA1252072](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1252072):
-  Brain, gill, heart, hepatopancreas, and leg muscle.
-- [PRJNA526613](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA526613):
-  Hepatopancreas.
-- [PRJNA517457](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA517457):
-  Hemocytes.
+RNA-seq data generated in-house have been deposited in the
+NCBI Sequence Read Archive (SRA) under the following BioProjects:
 
-The remaining 47 RNA-seq libraries were generated in-house and used locally.
-They are also available via SRA accessions: **TBD (already on NCBI, just need to add accessions).** 
+- [PRJNA1419231](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1419231):
+  Juvenile snow crab gene expression in response to ocean acidification.
+- [PRJNA1427894](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1427894):
+  Tanner crab cuticle gene expression in ocean acidification.
+- [PRJNA1427918](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1427918):
+  Chionoecetes spp. comparison in response to ocean acidification.
+- [PRJNA1427920](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1427920):
+  Snow crab female reproduction in ocean acidification and temperature treatments.
+- [PRJNA1428239](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1428239):
+  Tanner crab selection in ocean acidification.
+
+Individual SRA accessions, FASTQ filename prefixes, and corresponding
+EGAPx input identifiers are provided in
+[`rnaseq_sets_SRA.csv`](rnaseq_sets_SRA.csv).
+
+All RNA-seq libraries used for annotation have been deposited in SRA.
+Some datasets are scheduled for public release on April 1, 2027.
